@@ -1,15 +1,21 @@
-# Sahil Bablani
+<div align="center">
 
-## Pull request contributions
+<img width="100%" alt="Pixel-art matte black coupe driving past blinking server racks" src="assets/banner.svg">
 
-### By repository
+<img alt="Software Engineer, HPC Platform at Microsoft" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&amp;size=12&amp;duration=3000&amp;pause=900&amp;color=FFE066&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Software+Engineer+%C2%B7+HPC+Platform+%40+Microsoft&amp;repeat=false">
 
-<img width="100%" alt="Pull request totals and merged counts by repository" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Sahil-Bablani&amp;mode=repo-aggregate&amp;theme=dark&amp;min_stars=0&amp;limit=20&amp;sort=merged_desc%2Cstars_desc&amp;fields=repo%2Cstars%2Ctotal%2Cmerged%2Cmerged_rate&amp;stats=total_pr%2Cmerged_pr%2Cshowing_repos">
+<a href="https://sahil-bablani.github.io/"><img width="420" alt="Visit sahil-bablani.github.io" src="assets/website.svg"></a>
 
-### Pull request details
+</div>
 
-<img width="100%" alt="Pull requests with their titles, repositories, and merge status" src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=Sahil-Bablani&amp;mode=pr-list&amp;theme=dark&amp;status=all&amp;min_stars=0&amp;limit=20&amp;sort=status%2Cstars_desc&amp;stats=total_pr%2Cmerged_pr%2Cdisplay_pr%2Crepos_with_pr%2Crepos_with_merged_pr%2Cshowing_repos&amp;fields=repo%2Cstars%2Cpr_title%2Cpr_number%2Cstatus%2Ccreated_date%2Cmerged_date">
+<br>
 
-[Browse my public pull requests on GitHub](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ASahil-Bablani&type=pullrequests)
+<img width="100%" alt="High scores: pull requests and merged pull requests by repository" src="assets/scoreboard.svg">
 
-<sub>Cards powered by <a href="https://github.com/f14XuanLv/github-pr-stats">GitHub PR Stats</a>.</sub>
+<details>
+<summary><b>All pull requests</b></summary>
+<br>
+<img width="100%" alt="Player log: each pull request with its status, repository, and title" src="assets/pr-log.svg">
+</details>
+
+<sub>Pixel font: <a href="assets/fonts/OFL.txt">Press Start 2P</a> (SIL Open Font License).</sub>
