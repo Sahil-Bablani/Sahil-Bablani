@@ -13,7 +13,7 @@
 <!-- cards:start -->
 <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3ASahil-Bablani+-user%3ASahil-Bablani&amp;type=pullrequests"><img width="100%" alt="High scores: pull requests and merged pull requests by repository" src="assets/cards/scores-head-b539ab7a64.svg"></a>
 <a href="https://github.com/jundot/omlx"><img width="100%" alt="1st: jundot/omlx, 1 pull request, 1 merged" src="assets/cards/score-e3cf11967b.svg"></a>
-<a href="https://github.com/ollama/ollama"><img width="100%" alt="2nd: ollama/ollama, 2 pull requests, 0 merged" src="assets/cards/score-9447abf882.svg"></a>
+<a href="https://github.com/ollama/ollama"><img width="100%" alt="2nd: ollama/ollama, 2 pull requests, 0 merged" src="assets/cards/score-81891246f1.svg"></a>
 <a href="https://github.com/openvinotoolkit/openvino"><img width="100%" alt="3rd: openvinotoolkit/openvino, 1 pull request, 0 merged" src="assets/cards/score-f762888870.svg"></a>
 
 <details>
